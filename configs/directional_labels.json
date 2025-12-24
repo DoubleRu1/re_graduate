@@ -1,0 +1,5 @@
+{
+  "sensitive": ["INHIBITOR", "ACTIVATOR"],
+  "insensitive": ["BINDING", "NO_RELATION"]
+}
+

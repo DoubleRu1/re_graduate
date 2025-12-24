@@ -1,0 +1,18 @@
+[project]
+name = "biomed-moe-re"
+version = "0.1.0"
+description = "SciBERT + Two-Stage Entity-Pair Routed MoE for Biomedical Relation Extraction"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "torch==2.3.1",
+  "transformers==4.44.2",
+  "numpy>=1.24.0",
+  "scikit-learn>=1.2.0",
+  "pandas>=2.0.0",
+  "tqdm>=4.66.0",
+  "pyyaml>=6.0.0",
+]
+
+[project.scripts]
+run-all = "scripts.run_all:main"
